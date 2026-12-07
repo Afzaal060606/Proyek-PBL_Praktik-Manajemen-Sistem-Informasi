@@ -160,3 +160,8 @@ input::-ms-reveal, input::-ms-clear { display: none; }  /* sembunyikan ikon bawa
     .text-muted-sk { color: #444 !important; }
     .struk-sep { border-color: #000; }
 }
+/* ===== Dashboard: catatan keputusan ===== */
+.catatan { list-style: none; padding: 0; }
+.catatan li { position: relative; padding: .55rem 0 .55rem 1.25rem; border-bottom: 1px solid var(--sk-border); line-height: 1.55; }
+.catatan li:last-child { border-bottom: 0; }
+.catatan li::before { content: ""; position: absolute; left: 0; top: 1.05rem; width: 6px; height: 6px; border-radius: 50%; background: var(--sk-primary); }

@@ -2,6 +2,7 @@
 
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\BerandaController;
+use App\Http\Controllers\DashboardController;
 use App\Http\Controllers\PenjualanController;
 use Illuminate\Support\Facades\Route;
 
@@ -29,6 +30,11 @@ Route::middleware('auth')->group(function () {
     // ===== Beranda (semua peran, isi berbeda per peran) =====
     Route::get('/beranda', [BerandaController::class, 'index'])->name('beranda');
 
+    // ===== MIS — Dashboard manajer =====
+    Route::get('/dashboard', [DashboardController::class, 'index'])
+        ->middleware('role:manajer')
+        ->name('dashboard');
+
     // ===== TPS Penjualan — POS khusus kasir =====
     Route::middleware('role:kasir')->group(function () {
         Route::get('/penjualan/baru', [PenjualanController::class, 'create'])->name('penjualan.create');
@@ -47,6 +53,4 @@ Route::middleware('auth')->group(function () {
         Route::get('/penjualan/{penjualan}', [PenjualanController::class, 'show'])->name('penjualan.show');
         Route::post('/penjualan/{penjualan}/batal', [PenjualanController::class, 'batal'])->name('penjualan.batal');
     });
-
-    // ===== Langkah 5: route dashboard (MIS) ditambahkan di sini =====
 });
