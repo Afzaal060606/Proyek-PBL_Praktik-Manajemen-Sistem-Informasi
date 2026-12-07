@@ -131,3 +131,32 @@ input::-ms-reveal, input::-ms-clear { display: none; }  /* sembunyikan ikon bawa
     letter-spacing: 0; text-transform: none;
 }
 .table thead th { font-size: .8rem; letter-spacing: 0; text-transform: none; }
+/* ===== POS & keranjang ===== */
+.cart-row { display: grid; grid-template-columns: 1fr 72px 110px 36px; gap: .75rem; align-items: center; padding: .75rem 0; border-bottom: 1px solid var(--sk-border); }
+.qty-input { height: calc(2.1rem + 2px) !important; text-align: center; padding: .25rem !important; }
+.cart-total { display: flex; justify-content: space-between; align-items: baseline; padding-top: 1rem; font-weight: 700; }
+.cart-total .num { font-size: 1.6rem; font-weight: 500; }
+.btn-icon { width: 2.25rem; height: 2.25rem; border: 0; border-radius: 999px; background: transparent; color: var(--sk-muted); cursor: pointer; }
+.btn-icon:hover { background: var(--sk-border); color: #fff; }
+.dark-mode .custom-select option { background: var(--sk-surface-2); }
+
+/* ===== Modal & pagination ===== */
+.dark-mode .modal-content { background: var(--sk-surface); border: 1px solid var(--sk-border); border-radius: var(--sk-radius); }
+.dark-mode .modal-header, .dark-mode .modal-footer { border-color: var(--sk-border); }
+.dark-mode .close { color: var(--sk-text); text-shadow: none; }
+.dark-mode .page-link { background: var(--sk-surface); border-color: var(--sk-border); color: var(--sk-text); }
+.dark-mode .page-item.active .page-link { background: var(--sk-primary); border-color: var(--sk-primary); }
+.dark-mode .page-item.disabled .page-link { background: var(--sk-surface); color: var(--sk-muted); }
+
+/* ===== Struk ===== */
+.struk { max-width: 420px; }
+.struk-row { display: flex; justify-content: space-between; gap: 1rem; padding: .2rem 0; }
+.struk-sep { border-top: 1px dashed var(--sk-border); margin: .75rem 0; }
+@media print {
+    .main-header, .main-sidebar, .no-print, .alert { display: none !important; }
+    .content-wrapper { margin-left: 0 !important; }
+    body, .content-wrapper, .card { background: #fff !important; color: #000 !important; }
+    .card { border: 0 !important; }
+    .text-muted-sk { color: #444 !important; }
+    .struk-sep { border-color: #000; }
+}
