@@ -277,6 +277,6 @@ php artisan serve
 | Nama | Peran |
 |---|---|
 | Afzaal | Arsitektur sistem dan pengembangan source code |
-| _(nama rekan)_ | Dokumentasi dan video presentasi |
+| Muhammad Dzaki Pranaja | Dokumentasi dan video presentasi |
 
 Program Studi Teknologi Informasi · Fakultas Teknik · Universitas Negeri Yogyakarta · 2026
